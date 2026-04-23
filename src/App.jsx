@@ -82,7 +82,7 @@ function App() {
         </div>
       ) : (
         <>
-          <h2>Sorry ? 😳</h2>
+          <h2>Sorry Shweta? 😳</h2>
 
           {/* 💖 Hearts */}
           {hearts.map((h) => (
